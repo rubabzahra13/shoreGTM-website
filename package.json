@@ -1,0 +1,11 @@
+{
+  "name": "shore-gtm-website",
+  "private": true,
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "install:all": "npm ci --prefix design1 --include=dev && npm ci --prefix design2 --include=dev",
+    "build": "node scripts/build.mjs"
+  }
+}

@@ -1,0 +1,48 @@
+// The five steps, each mapped to an existing Shore GTM service.
+export const STEPS = [
+  {
+    name: "Find",
+    plain: "What’s slowing you down",
+    summary: "We find what’s slowing you down",
+    service: "GTM Diagnostic",
+    when: "Growth is off plan and you don’t know why.",
+    how: "We look at your data, handoffs and daily work, and listen to what slows your team down.",
+    get: ["The real problem", "The evidence for it", "A clear next move"],
+  },
+  {
+    name: "Prioritize",
+    plain: "What’s worth fixing first",
+    summary: "We rank the problems with you",
+    service: "AI Investment Prioritization",
+    when: "You have many problems or AI ideas and need to choose.",
+    how: "We score each one. You re-order the list based on how your business really works.",
+    get: ["A ranked list", "What to pause or stop", "A business case for the best bets"],
+  },
+  {
+    name: "Plan",
+    plain: "How we’ll fix it",
+    summary: "We plan the first fix",
+    service: "Strategy & Roadmap",
+    when: "You know what’s wrong and need to decide what changes.",
+    how: "We define the fix, who owns it, what happens first and how success is measured.",
+    get: ["A focused plan", "Clear priorities and owners", "A 90-day path forward"],
+  },
+  {
+    name: "Build",
+    plain: "Built with you",
+    summary: "We build it with you",
+    service: "GTM Build",
+    when: "You know what needs to change but need a team to build it.",
+    how: "We record where you’re starting, then build in stages. In regular feedback calls you see new features and tell us what to change.",
+    get: ["A tested, working solution", "Help getting your team using it", "A before-and-after measure"],
+  },
+  {
+    name: "Keep improving",
+    plain: "Ongoing guidance",
+    summary: "We guide what comes next",
+    service: "GTM AI Advisory",
+    when: "You want ongoing senior guidance without hiring a full-time AI executive.",
+    how: "We review results with your leadership team.",
+    get: ["Clear calls on what to scale", "What to pause", "What to stop"],
+  },
+];
