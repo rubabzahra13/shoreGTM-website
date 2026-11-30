@@ -41,7 +41,7 @@ export default function AboutPage() {
               <p className="opening">Patrick Rooney has spent his career building, running, growing, and changing businesses.</p>
               <p>He founded and sold Zocalo Group to Omnicom and founded QUEsocial, an employee advocacy SaaS platform later acquired by private equity.</p>
               <p>He has served as a CEO, CMO, GM, and Chief Marketing &amp; Innovation Officer and has led GTM across marketing, sales, customer success, and product.</p>
-              <p>He has also led the integration of seven businesses into one company—work that required more than strategy. It required decisions about people, process, positioning, customers, technology, investment, and how the work would actually get done.</p>
+              <p>He has also led the integration of seven businesses into one company: work that required more than strategy. It required decisions about people, process, positioning, customers, technology, investment, and how the work would actually get done.</p>
             </div>
           </div>
           <ExperienceStats row />

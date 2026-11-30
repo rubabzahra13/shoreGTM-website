@@ -5,7 +5,7 @@ import { ASSESSMENT_URL, CALENDLY_URL } from "@/lib/links";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Schedule a discovery call with Shore GTM - a practical conversation about fit and next steps.",
+    "Schedule a discovery call with Shore GTM: a practical conversation about fit and next steps.",
 };
 
 export default function ContactPage() {

@@ -173,7 +173,7 @@ He founded and sold Zocalo Group to Omnicom and founded QUEsocial, an employee a
 
 He has served as a CEO, CMO, GM, and Chief Marketing & Innovation Officer and has led GTM across marketing, sales, customer success, and product.
 
-He has also led the integration of seven businesses into one company—work that required more than strategy. It required decisions about people, process, positioning, customers, technology, investment, and how the work would actually get done.
+He has also led the integration of seven businesses into one company: work that required more than strategy. It required decisions about people, process, positioning, customers, technology, investment, and how the work would actually get done.
 
 Stat strip: **25+** years · **3x** founder · **2** exits · **7** businesses integrated into one
 

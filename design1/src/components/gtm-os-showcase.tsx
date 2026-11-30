@@ -130,7 +130,7 @@ export function GtmOsShowcase() {
             <div className="mt-10">
               <p className="max-w-[34rem] text-[1rem] leading-[1.7] text-shore-body">
                 Shore GTM is a Certified GTM Partner. We use the eight-pillar GTM Operating System™
-                from GTM Partners to evaluate go-to-market as one connected system - so leadership
+                from GTM Partners to evaluate go-to-market as one connected system; so leadership
                 finds the real constraint instead of treating the symptom.
               </p>
               <Link

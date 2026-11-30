@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     q: "What does Shore GTM do?",
-    a: "Shore GTM helps B2B companies find what is holding back growth, determine what needs to change, and build the solution - using AI where it improves the business result.",
+    a: "Shore GTM helps B2B companies find what is holding back growth, determine what needs to change, and build the solution; we use AI where it improves the business result.",
   },
   {
     q: "Do we have to start with the GTM Diagnostic?",
@@ -31,7 +31,7 @@ const faqs = [
   },
   {
     q: "How do you measure success and ROI?",
-    a: "Every initiative begins with a defined business outcome, current performance baseline, agreed KPIs, and a method for calculating value. We measure changes in commercial and operating performance - not simply licenses, prompts, automations, or reported hours saved.",
+    a: "Every initiative begins with a defined business outcome, current performance baseline, agreed KPIs, and a method for calculating value. We measure changes in commercial and operating performance; not simply licenses, prompts, automations, or reported hours saved.",
   },
   {
     q: "We've tried AI tools before and didn't see the results. Why would this be different?",

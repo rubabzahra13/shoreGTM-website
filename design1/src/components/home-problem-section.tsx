@@ -15,7 +15,7 @@ export function HomeProblemSection({ cards }: { cards: ProblemCard[] }) {
             </SectionHeading>
             <p className="mt-5 max-w-[38ch] text-[1.025rem] leading-[1.7] text-shore-body">
               A missed number is easy to see but the reason behind it usually isn&apos;t. Revenue is
-              an interconnected system - so fixing the most visible problem often does not fix the
+              an interconnected system; so fixing the most visible problem often does not fix the
               business.
             </p>
             <div className="mt-8 border-l-2 border-shore-teal pl-5">

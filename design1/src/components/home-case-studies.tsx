@@ -6,7 +6,7 @@ const caseStudies = [
     metricLabel: "Prospecting time",
     industry: "Cybersecurity · B2B SaaS",
     problem:
-      "Reps spent nearly half the week digging for warm introductions already sitting in their LinkedIn networks - more time on research than with customers.",
+      "Reps spent nearly half the week digging for warm introductions already sitting in their LinkedIn networks: more time on research than with customers.",
     result:
       "Shore GTM surfaces the right introductions, drafts the ask, keeps the CRM current, and stages call prep overnight. Reps get back the better part of two days each week.",
   },
@@ -17,7 +17,7 @@ const caseStudies = [
     problem:
       "Orders arrived by email, lived in spreadsheets, and stalled when details were missing. Growth was breaking delivery, and headcount was not the answer.",
     result:
-      "One dashboard now reads orders, flags gaps, schedules work, and drafts customer updates for approval - about 15 hours back per person every week.",
+      "One dashboard now reads orders, flags gaps, schedules work, and drafts customer updates for approval: about 15 hours back per person every week.",
   },
 ] as const;
 

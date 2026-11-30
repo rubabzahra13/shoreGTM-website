@@ -140,7 +140,7 @@ export function HomeHero() {
 
           <p className="home-hero__reveal home-hero__reveal--3 mt-7 max-w-[40ch] text-[1.0625rem] leading-[1.7] text-white sm:text-[1.125rem]">
             Shore GTM helps B2B companies pinpoint the problem, improve the workflows that slow
-            growth, and apply AI where it makes sense - so revenue becomes faster, more efficient,
+            growth, and apply AI where it makes sense; so revenue becomes faster, more efficient,
             and more profitable.
           </p>
 

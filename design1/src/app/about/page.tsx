@@ -6,7 +6,7 @@ import { CALENDLY_URL } from "@/lib/links";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "Shore GTM was founded by Patrick Rooney - operator-led AI executive advisory for measurable business performance.",
+    "Shore GTM was founded by Patrick Rooney: operator-led AI executive advisory for measurable business performance.",
 };
 
 const principles = [
@@ -268,7 +268,7 @@ export default function AboutPage() {
                   led GTM across marketing, sales, customer success, and product.
                 </p>
                 <p>
-                  He has also led the integration of seven businesses into one company - work that
+                  He has also led the integration of seven businesses into one company: work that
                   required more than strategy. It required decisions about people, process,
                   positioning, customers, technology, investment, and how the work would actually get
                   done.

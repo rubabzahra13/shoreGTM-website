@@ -25,7 +25,7 @@ export function FiveWaysStart({ offerings }: { offerings: EngagementOffering[] }
             Start with the most important question leadership needs to answer.
           </SectionHeading>
           <p className="mt-5 max-w-[44ch] text-[1.025rem] leading-[1.7] text-shore-body">
-            Focus on the problem in front of you - then choose the engagement that matches it.
+            Focus on the problem in front of you; then choose the engagement that matches it.
           </p>
         </div>
 

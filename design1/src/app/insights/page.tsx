@@ -7,7 +7,7 @@ import { CALENDLY_URL } from "@/lib/links";
 export const metadata: Metadata = {
   title: "Insights",
   description:
-    "Steady thinking for a fast-moving AI world - practical GTM and AI insights from Shore GTM.",
+    "Steady thinking for a fast-moving AI world: practical GTM and AI insights from Shore GTM.",
 };
 
 const posts = [
@@ -93,7 +93,7 @@ export default function InsightsPage() {
           mediaAlt="Calm harbor at dawn with still water and soft coastal fog"
           eyebrow="Insights"
           headline="Steady thinking for a fast-moving AI world."
-          lead="Practical GTM and AI writing for leadership teams who need clearer decisions - not more noise."
+          lead="Practical GTM and AI writing for leadership teams who need clearer decisions; not more noise."
           details={["Operator perspective", "Evidence over opinion", "Built for GTM leaders"]}
           action="Book a discovery call"
           href={CALENDLY_URL}

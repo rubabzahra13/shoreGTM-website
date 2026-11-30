@@ -23,7 +23,7 @@ export function HomeAiSection() {
             <div className="mt-6 max-w-[46ch] space-y-4 text-[1.025rem] leading-[1.7] text-shore-pale">
               <p>
                 Employees will keep using AI to research faster, write better, and automate routine
-                work. That is useful - but individual productivity does not automatically become
+                work. That is useful; but individual productivity does not automatically become
                 better company performance.
               </p>
               <p>
