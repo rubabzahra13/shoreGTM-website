@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Raw screen recordings and unused clips stay on this machine (they also show the desktop).
+# Only the prepared background video and its still are committed.
+public/media/*
+!public/media/sea.mp4
+!public/media/sea-poster.jpg
