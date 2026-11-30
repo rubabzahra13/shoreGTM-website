@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { Hero } from "@/components/hero";
+import { PageLead } from "@/components/page-lead";
+import { PatrickByline } from "@/components/patrick-byline";
 import { external } from "@/lib/links";
 import { asset } from "@/lib/asset";
 
@@ -47,46 +48,43 @@ const MORE = [
 
 export default function InsightsPage() {
   return (
-    <>
-      <Hero image="insights-hero.jpg" title="Clear thinking on AI and growth.">
+    <main>
+      <PageLead title="Clear thinking on AI and growth." photo="v2/web/insights.jpg">
         <p>Practical notes from Patrick Rooney.</p>
-      </Hero>
+        <PatrickByline />
+      </PageLead>
 
-      <main>
-        <section className="section" aria-labelledby="featured">
-          <div className="wrap">
-            <div className="section-head"><h2 id="featured">Featured</h2></div>
-            <div className="grid grid-3">
-              {FEATURED.map((article) => (
-                <a key={article.slug} className="card article" href={BLOG + article.slug} {...external}>
-                  <img src={asset(article.image)} alt="" />
-                  <div>
-                    <h3>{article.title}</h3>
-                    <p>{article.summary}</p>
-                    <span>Read article</span>
-                  </div>
+      <section className="featured" aria-labelledby="featured">
+        <div className="wrap">
+          <h2 id="featured">Featured</h2>
+          <div className="articles">
+            {FEATURED.map((article) => (
+              <a key={article.slug} className="article" href={BLOG + article.slug} {...external}>
+                <img src={asset(article.image)} alt="" />
+                <h3>{article.title}</h3>
+                <p>{article.summary}</p>
+                <span>Read article</span>
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="more" aria-labelledby="more">
+        <div className="wrap two-col">
+          <h2 id="more">More articles</h2>
+          <ul className="rows">
+            {MORE.map((article) => (
+              <li key={article.slug}>
+                <a href={BLOG + article.slug} {...external}>
+                  <img src={asset(article.image)} alt="" loading="lazy" />
+                  <span>{article.title}</span>
                 </a>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section className="section section-white" aria-labelledby="more">
-          <div className="wrap">
-            <div className="section-head"><h2 id="more">More articles</h2></div>
-            <ul className="rows">
-              {MORE.map((article) => (
-                <li key={article.slug}>
-                  <a href={BLOG + article.slug} {...external}>
-                    <img src={asset(article.image)} alt="" loading="lazy" />
-                    <span>{article.title}</span>
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-      </main>
-    </>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+    </main>
   );
 }

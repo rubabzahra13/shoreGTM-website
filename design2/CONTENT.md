@@ -38,27 +38,14 @@ Today's five services, arranged as one path. All five names stay visible.
 
 **Job:** "That's my problem, and they can help."
 
+**Look ("Clear Water"):** white leads, navy for text, teal for one large block, coral only on buttons. Photos fade softly along the wave from the logo, and sections blend into each other with no hard edges. Photos are in `public/images/v2/` (web-sized copies in `v2/web/`). All five pages use this look: headline beside a photo on the first screen, and at most one teal block per page.
+
 ### Hero
 - **Headline:** Find what's slowing your business down.
 - **Subline:** We help B2B companies find the problem, choose what's worth fixing, and build the fix with you, using AI where it helps.
 - **Buttons:** Take the free assessment · Book a 30-minute call
 
-### Sound familiar?
-- **Growth is off plan.** Everyone has a different idea why.
-- **Your team is buried in manual work.** Hours go to research, data entry and chasing details.
-- **You have plenty of AI ideas.** You don't know which will pay off.
-
-### How we help
-Heading: **You don't need to know the answer yet.**
-
-Photo: Patrick leading a workshop.
-
-Compact version of the arrow diagram: Find → Prioritize → Plan → Build → Keep improving
-
-Link: See how we work
-
-### Results
-Heading: **Less busywork. More time for customers.**
+### Results (directly under the hero, no heading)
 
 **Cybersecurity software**
 **20 hours a week of prospecting, now under 3**
@@ -68,9 +55,25 @@ We built a system that finds warm introductions and handles the paperwork. The r
 **75% less time on order management**
 Orders, scheduling and payroll prep moved into one dashboard. AI drafts the customer messages; people approve them.
 
+### Sound familiar?
+- **Growth is off plan.** Everyone has a different idea why.
+- **Your team is buried in manual work.** Hours go to research, data entry and chasing details.
+- **You have plenty of AI ideas.** You don't know which will pay off.
+
+### How we help
+Heading: **You don't need to know the answer yet.**
+
+Line: Five steps. Start at the one that matches where you are.
+
+Photo: the antique compass.
+
+Compact version of the arrow diagram, with service names: Find → Prioritize → Plan → Build → Keep improving
+
+Link: See how we work
+
 ### Why Shore GTM
 Heading: **Led by someone who has been in your seat.**
-Photo: Patrick speaking to a room.
+Photo: Patrick speaking to a room, with his headshot beside his name.
 
 Patrick Rooney has spent his career building, running, growing, and changing businesses.
 
@@ -94,6 +97,8 @@ Link: Meet Patrick
 ### Hero
 - **Headline:** From "something's off" to a working fix.
 - **Subline:** Five steps. Start at the one that matches where you are.
+- **Buttons:** Take the free assessment · Book a 30-minute call (note: about 15 minutes)
+- **Photo:** a boat's wake from above
 
 ### The path
 The interactive arrow diagram. Each step opens this content:
@@ -128,7 +133,7 @@ The interactive arrow diagram. Each step opens this content:
 - **Sales and marketing:** less research and admin, better-fit prospects.
 - **Customer success:** earlier warning of customers at risk.
 
-Photo: Patrick reviewing a go-to-market plan.
+Photo: Patrick reviewing a go-to-market plan (beside the three lines, on the teal block).
 
 Line: AI handles the repetitive work. Your people review and decide.
 
@@ -157,10 +162,9 @@ Same as Home.
 ### Hero
 - **Headline:** Advice from someone who has had to make the call.
 - **Subline:** Meet Patrick Rooney, founder of Shore GTM.
+- **Photo:** Patrick speaking to a room, with his headshot under the subline
 
 ### Patrick's experience
-Photo: Patrick speaking to a room, with his headshot beside his name.
-
 Heading: **25+ years of making the decisions from inside the business.**
 
 Patrick Rooney has spent his career building, running, growing, and changing businesses.
@@ -176,7 +180,7 @@ Stat strip: **25+** years · **3x** founder · **2** exits · **7** businesses i
 ### How we think
 Heading: **That experience shapes how Shore works today.**
 
-Photo: Patrick leading a workshop.
+Photo: Patrick reviewing a go-to-market plan.
 
 - **The business problem comes first.** Technology follows.
 - **Evidence over opinion.** We test assumptions against your data.
@@ -219,7 +223,7 @@ GTM OS Certified Partner, MIT Sloan AI Adoption and AI Academy badges, from the 
 
 - **Headline:** Tell us what's slowing you down.
 - **Line:** 30 minutes. No brief or sales pitch. We'll talk through the problem and suggest a next step.
-- **Call card:** "Talk to us", Patrick's headshot and name, and the button Book a 30-minute call
+- **First screen:** Patrick's headshot and name, the button Book a 30-minute call, and the jetty photo
 - **Email:** hello@shoregtm.com · We reply within one business day.
 - **Secondary:** Prefer to start on your own? Take the free 15-minute assessment
 

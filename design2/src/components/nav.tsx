@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
-import { PAGES } from "@/lib/links";
+import { ASSESSMENT, PAGES, external } from "@/lib/links";
 import { asset } from "@/lib/asset";
 
 export function Nav() {
@@ -13,7 +13,7 @@ export function Nav() {
   return (
     <nav className="wrap nav" aria-label="Main">
       <Link className="logo" href="/">
-        <img src={asset("shore-logo-white.png")} alt="Shore GTM home" />
+        <img src={asset("shore-logo-navy.png")} alt="Shore GTM home" />
       </Link>
       <button type="button" className="menu-toggle" aria-expanded={open} aria-controls="menu" onClick={() => setOpen(!open)}>
         Menu
@@ -27,6 +27,7 @@ export function Nav() {
           </li>
         ))}
       </ul>
+      <a className="btn btn-main nav-cta" href={ASSESSMENT} {...external}>Free assessment</a>
     </nav>
   );
 }

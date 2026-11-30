@@ -1,14 +1,21 @@
 import type { Metadata } from "next";
 import { Actions } from "@/components/actions";
-import { ClosingBand } from "@/components/closing-band";
+import { CloseSection } from "@/components/close-section";
 import { FiveSteps } from "@/components/five-steps";
-import { Hero } from "@/components/hero";
-import { asset } from "@/lib/asset";
+import { Lines } from "@/components/lines";
+import { PageLead } from "@/components/page-lead";
+import { WavePhoto } from "@/components/wave-photo";
 
 export const metadata: Metadata = {
   title: "What We Do",
   description: "Five steps from a problem to a working fix. Start at the one that matches where you are.",
 };
+
+const BUILD = [
+  { title: "Operations", text: "Less manual work in the day-to-day." },
+  { title: "Sales and marketing", text: "Less research and admin, better-fit prospects." },
+  { title: "Customer success", text: "Earlier warning of customers at risk." },
+];
 
 const QUESTIONS = [
   ["Do we have to start with the Diagnostic?", "No. Start at the step that matches where you are."],
@@ -19,53 +26,44 @@ const QUESTIONS = [
 
 export default function WhatWeDoPage() {
   return (
-    <>
-      <Hero image="compass.jpg" focus="right center" title="From “something’s off” to a working fix.">
+    <main>
+      <PageLead title="From “something’s off” to a working fix." photo="v2/web/what-we-do.jpg" position="65% center">
         <p>Five steps. Start at the one that matches where you are.</p>
-      </Hero>
+        <Actions />
+        <p className="note">The assessment takes about 15 minutes.</p>
+      </PageLead>
 
-      <main>
-        <div className="section">
-          <div className="wrap">
-            <section className="start" aria-labelledby="start-title">
-              <div>
-                <h2 id="start-title">Start here</h2>
-                <p>Take the free assessment (about 15 minutes) or book a call.</p>
-              </div>
-              <Actions callLabel="Book a call" />
-            </section>
-            <FiveSteps />
-          </div>
+      <section className="path" aria-label="The five steps">
+        <div className="wrap">
+          <FiveSteps />
         </div>
+      </section>
 
-        <section className="section section-white" aria-labelledby="build">
-          <div className="wrap">
-            <div className="section-head"><h2 id="build">What we build</h2></div>
-            <figure className="photo photo-wide">
-              <img src={asset("patrick-meeting.jpg")} alt="Patrick Rooney reviewing a go-to-market plan with two colleagues" loading="lazy" style={{ objectPosition: "center 5%" }} />
-            </figure>
-            <div className="grid grid-3">
-              <article className="card s1"><h3>Operations</h3><p>Less manual work in the day-to-day.</p></article>
-              <article className="card s2"><h3>Sales and marketing</h3><p>Less research and admin, better-fit prospects.</p></article>
-              <article className="card s4"><h3>Customer success</h3><p>Earlier warning of customers at risk.</p></article>
-            </div>
+      <section className="row flip teal" aria-labelledby="build">
+        <div className="wrap">
+          <div className="copy">
+            <h2 id="build">What we build</h2>
+            <Lines items={BUILD} />
             <p className="promise">AI handles the repetitive work. Your people review and decide.</p>
           </div>
-        </section>
+        </div>
+        <WavePhoto src="patrick-meeting.jpg" alt="Patrick Rooney reviewing a go-to-market plan with two colleagues" edge="right" className="side teal-photo" position="48% center" />
+      </section>
 
-        <section className="section" aria-labelledby="questions">
-          <div className="wrap">
-            <div className="section-head"><h2 id="questions">Common questions</h2></div>
-            <div className="faq">
-              {QUESTIONS.map(([question, answer]) => (
-                <details key={question}><summary>{question}</summary><p>{answer}</p></details>
-              ))}
-            </div>
+      <section className="questions" aria-labelledby="questions">
+        <div className="wrap two-col">
+          <h2 id="questions">Common questions</h2>
+          <div className="faq">
+            {QUESTIONS.map(([question, answer]) => (
+              <details key={question}><summary>{question}</summary><p>{answer}</p></details>
+            ))}
           </div>
-        </section>
+        </div>
+      </section>
 
-        <ClosingBand white />
-      </main>
-    </>
+      <CloseSection title="Not sure what’s wrong? Start there." text="No brief needed. Bring the problem that keeps coming up.">
+        <Actions />
+      </CloseSection>
+    </main>
   );
 }
